@@ -27,8 +27,6 @@
 
 1. Go to the site URL: https://import.brightlightventuresph.com/login .
 
-![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/UserAccountManagement/1.png)
-
 2. Provide correct UserName and Password.
 
 3. Press Login button.
