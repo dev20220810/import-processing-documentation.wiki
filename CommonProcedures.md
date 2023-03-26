@@ -30,3 +30,26 @@
 2. Provide correct UserName and Password.
 
 3. Press Login button.
+
+# How to reset password
+
+1. Access to https://import.brightlightventuresph.com/login and then click "Forgot password?" hyperlinked text;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/UserAccountManagement/6.png)
+
+2. Provide your email account and then press "SEND OTP" button;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/UserAccountManagement/7.png)
+
+
+3. You will receive OTP mail so fill up the following form;
+
+[OTP mail]
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/UserAccountManagement/8.png)
+
+[Change password]
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/UserAccountManagement/9.png)
+
+*Now you can login by using the new password.
