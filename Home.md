@@ -8,5 +8,5 @@ https://import.brightlightventuresph.com/
 
 - [Entire System Flow](EntireSystemFlow)
 - [Common Procedures](CommonProcedures)
-- [For Truckers](ForConsignees)
 - [For Shipping Lines](ForShippingLines)
+- [For Consignees](ForConsignees)
