@@ -10,9 +10,9 @@
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/5.VerifyAccount.png)
 
-5. On the other hand you will receive OTP; One Time Password mail in the inbox of the email account that you provided in the Sign-up Form. Provide the OTP indicated in the text body of the email message in the page correctly and then press VERIFY button to verify your email account.
+4. On the other hand you will receive OTP; One Time Password mail in the inbox of the email account that you provided in the Sign-up Form. Provide the OTP indicated in the text body of the email message in the page correctly and then press VERIFY button to verify your email account.
 
-6. If you have already done successfully, you will receive the email like below in the inbox of your email account;
+5. If you have already done successfully, you will receive the email like below in the inbox of your email account;
 
 ![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/7.UserRegistrationSuccessMail.png)
 
