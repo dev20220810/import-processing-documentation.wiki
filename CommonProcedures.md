@@ -4,7 +4,7 @@
 
 2. Fill up all of the fields in the Sign-up form with correct values and then press LOGIN button;
 
-![](https://raw.githubusercontent.com/dev20220810/bright-light-ventures-ph-documentation/master/images/UserAccountManagement/2.SignUpForm.png)
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/UserAccountManagement/2.png)
 
 3. You will be redirected the following page;
 
