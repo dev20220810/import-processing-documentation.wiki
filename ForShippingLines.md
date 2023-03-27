@@ -20,3 +20,10 @@
 
 ![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/ShippingLines/5.png)
 
+# How to view records imported into those tables, bl_numbers / containers / generals
+
+1. Access to the following URL;
+
+https://import.brightlightventuresph.com/admin/master_tables
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/ShippingLines/6.png)
