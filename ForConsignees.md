@@ -22,3 +22,16 @@
 
 ![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/5.png)
 
+## Specify Container Pull-Out Schedule Date
+
+1. In the modal window opened click the inner icon to show the calendar control to specify the date;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/6.png)
+
+2. After selecting the date click "ADD PULL-OUT SCHEDULE DATE" button;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/7.png)
+
+3. Confirm if the date is indicated in the field;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/8.png)
