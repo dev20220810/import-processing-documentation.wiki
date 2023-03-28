@@ -35,3 +35,13 @@
 3. Confirm if the date is indicated in the field;
 
 ![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/8.png)
+
+## Select Transaction Category
+
+1. Select any of the following 4 Transaction Categories;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/9.png)
+
+**Depending on the category selected kind / number of document(s) to be uploaded will differ dynamically;*
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/10.png)
