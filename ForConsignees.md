@@ -45,3 +45,19 @@
 **Depending on the category selected kind / number of document(s) to be uploaded will differ dynamically;*
 
 ![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/10.png)
+
+## How to upload file(s)
+
+1. Click inside the file input to open file selection dialog window;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/11.png)
+
+2. Select file(s) to be uploaded and then press "Open" button to upload the file(s);
+
+**You can upload multiple files. In the case the system will merge those PDF's in server side to compile them into 1 file.*
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/12.png)
+
+3. After uploaded the file(s) you will see the one uploaded to the server in the "File(s) Registered" section;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/13.png)
