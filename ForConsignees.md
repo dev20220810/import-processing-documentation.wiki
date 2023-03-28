@@ -61,3 +61,15 @@
 3. After uploaded the file(s) you will see the one uploaded to the server in the "File(s) Registered" section;
 
 ![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/13.png)
+
+**Memo---If there're several file inputs in the "File(s) To Be Uploaded" section, you need to finish uploading all of them. After that you will see "ISSUE TICKET" button.*
+
+## How to Issue Ticket
+
+1. Press "ISSUE TICKET" button to create a transaction record in the system;
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/14.png)
+
+**Go to check if the transaction record already properly created;*
+
+![](https://raw.githubusercontent.com/dev20220810/import-processing-documentation/master/images/Consignees/15.png)
